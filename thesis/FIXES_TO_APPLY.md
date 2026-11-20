@@ -475,6 +475,20 @@ words (limit 150 to 200). Points noticed, for the author to decide:
 72. Table of contents: the dots of the APPENDIX line were typed by hand. Updating the table in Word
     puts the line back to the automatic form.
 
+**Status (2026-11-19):** items 68 to 72 applied to the submission copy at the author's request
+("fix them for me"). Items 68 to 71 are the five wordings as listed; only the comma was removed
+from the abstract's last sentence, the rest of the author's wording is kept. Item 72 needed more
+than an update: the table in the submission copy had been replaced in Word by a standard one that
+does not read entry fields, so TITLE PAGE, TABLE OF CONTENTS and APPENDIX had been typed in by hand
+and an update removed two of them. The table was set to read entry fields again and its heading
+given an outline level, so all three lines are produced automatically (94 entries, pages vii to
+ix); the hand-typed TITLE PAGE line was removed so that it does not appear twice. Compared with the
+copy as supplied, no other text changed; 109 pages, the same page numbers.
+
+Noticed and left as the author has them: the abstract is single-spaced (the guideline asks for
+double spacing; version 11 had it double-spaced), and the heading TABLE OF CONTENTS is at the left
+margin while the other preliminary headings are centred.
+
 ## Still open, not contradictions
 
 - Ch. 1, §1.4 does not list the limitation found in Ch. 4 (a visible field can disclose a masked one). To consider in the Chapter One fine-tune.
